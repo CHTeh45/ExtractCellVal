@@ -1,14 +1,11 @@
 from openpyxl import load_workbook
-
 from openpyxl.utils import get_column_letter
 
-
+# Path to the target workbook — update this to point at the file you want to inspect
+FILE_PATH = r"D:\Dev\ExtractCellVal\Daily Lab Reports January 2026.xlsx"
 
 # Load Excel file
-
-file_path = r"D:\Dev\ExtractCellVal\1-Daily Lab Reports January 2026.xlsx"
-
-wb = load_workbook(file_path, data_only=True)
+wb = load_workbook(FILE_PATH, data_only=True)
 
 ws = wb.active  # or specify sheet: wb['Sheet1']
 
